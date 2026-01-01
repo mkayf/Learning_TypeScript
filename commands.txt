@@ -1,0 +1,4 @@
+npm init -y => setup project for package.json
+npx i -D typescript => install typescript for project only
+npx tsc --init => create tsconfig.json file for configurations
+npx tsc => compile ts code to js code
